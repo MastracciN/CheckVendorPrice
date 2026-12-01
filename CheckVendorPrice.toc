@@ -1,0 +1,7 @@
+## Interface: 16001
+## Version: 1.0.0
+## Title: Check Vendor Price
+## Notes: Check bags for lowest value vendor item
+## Author: Snacc
+
+CheckVendorPrice.lua
